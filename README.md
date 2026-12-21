@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1633-percentage-of-users-attended-a-contest](https://github.com/rakeshkannepelli/MY_LEETHUB/tree/master/1633-percentage-of-users-attended-a-contest) |
 | [1683-invalid-tweets](https://github.com/rakeshkannepelli/MY_LEETHUB/tree/master/1683-invalid-tweets) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/rakeshkannepelli/MY_LEETHUB/tree/master/1741-find-total-time-spent-by-each-employee) |
+| [1757-recyclable-and-low-fat-products](https://github.com/rakeshkannepelli/MY_LEETHUB/tree/master/1757-recyclable-and-low-fat-products) |
 | [1789-primary-department-for-each-employee](https://github.com/rakeshkannepelli/MY_LEETHUB/tree/master/1789-primary-department-for-each-employee) |
 | [1873-calculate-special-bonus](https://github.com/rakeshkannepelli/MY_LEETHUB/tree/master/1873-calculate-special-bonus) |
 | [1965-employees-with-missing-information](https://github.com/rakeshkannepelli/MY_LEETHUB/tree/master/1965-employees-with-missing-information) |
